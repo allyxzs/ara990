@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e7cf"/>
+<text x="32" y="42" font-family="Georgia,serif" font-size="24" fill="#5b3a1e">ARA 990 · Tradução Universal — confiança da demo</text>
+<text x="32" y="68" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#8a6a42">tradutor de brinquedo: ambiguidade e desconhecidas derrubam a confiança, de propósito</text>
+<text x="32" y="120" font-family="monospace" font-size="13" fill="#5b3a1e">1. pt→velmira</text>
+<text x="150" y="120" font-family="monospace" font-size="12" fill="#8a6a42">Olá amigo, eu vejo a lua e</text>
+<rect x="300" y="104" width="460" height="20" fill="#e2d2ae"/>
+<rect x="300" y="104" width="450.8" height="20" fill="#2e6f5e"/>
+<text x="768" y="120" font-family="monospace" font-size="13" fill="#5b3a1e">0.98</text>
+<text x="32" y="166" font-family="monospace" font-size="13" fill="#5b3a1e">2. pt→tarku</text>
+<text x="150" y="166" font-family="monospace" font-size="12" fill="#8a6a42">Eu quero a manga</text>
+<rect x="300" y="150" width="460" height="20" fill="#e2d2ae"/>
+<rect x="300" y="150" width="401.4" height="20" fill="#c98a2d"/>
+<text x="768" y="166" font-family="monospace" font-size="13" fill="#5b3a1e">0.87</text>
+<text x="32" y="212" font-family="monospace" font-size="13" fill="#5b3a1e">3. pt→tarku (fruta)</text>
+<text x="150" y="212" font-family="monospace" font-size="12" fill="#8a6a42">Eu quero a manga</text>
+<rect x="300" y="196" width="460" height="20" fill="#e2d2ae"/>
+<rect x="300" y="196" width="435.9" height="20" fill="#2e6f5e"/>
+<text x="768" y="212" font-family="monospace" font-size="13" fill="#5b3a1e">0.95</text>
+<text x="32" y="258" font-family="monospace" font-size="13" fill="#5b3a1e">4. velmira→pt</text>
+<text x="150" y="258" font-family="monospace" font-size="12" fill="#8a6a42">Selu amika, mi ama musika</text>
+<rect x="300" y="242" width="460" height="20" fill="#e2d2ae"/>
+<rect x="300" y="242" width="450.8" height="20" fill="#2e6f5e"/>
+<text x="768" y="258" font-family="monospace" font-size="13" fill="#5b3a1e">0.98</text>
+<text x="32" y="304" font-family="monospace" font-size="13" fill="#5b3a1e">5. pt→solenne (dinheiro)</text>
+<text x="150" y="304" font-family="monospace" font-size="12" fill="#8a6a42">O banco perto da ponte</text>
+<rect x="300" y="288" width="460" height="20" fill="#e2d2ae"/>
+<rect x="300" y="288" width="438.8" height="20" fill="#2e6f5e"/>
+<text x="768" y="304" font-family="monospace" font-size="13" fill="#5b3a1e">0.95</text>
+<text x="32" y="350" font-family="monospace" font-size="13" fill="#5b3a1e">6. pt→velmira</text>
+<text x="150" y="350" font-family="monospace" font-size="12" fill="#8a6a42">Eu vejo o computador</text>
+<rect x="300" y="334" width="460" height="20" fill="#e2d2ae"/>
+<rect x="300" y="334" width="349.6" height="20" fill="#c98a2d"/>
+<text x="768" y="350" font-family="monospace" font-size="13" fill="#5b3a1e">0.76</text>
+<text x="32" y="424" font-family="Georgia,serif" font-size="13" fill="#8a6a42">Frase 6 tem palavra fora do dicionário; a 2 é ambígua sem contexto e a 3, a mesma com contexto.</text>
+</svg>

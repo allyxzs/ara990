@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#f3e7cf"/>
+  <g stroke="#8a5a2b" stroke-width="3">
+    <rect x="45" y="178" width="150" height="40" fill="#d9a05b"/>
+    <rect x="62" y="140" width="116" height="40" fill="#e0aa63"/>
+    <rect x="80" y="104" width="80" height="38" fill="#d9a05b"/>
+    <rect x="96" y="72" width="48" height="34" fill="#e0aa63"/>
+    <path d="M108 72 L120 40 L132 72 Z" fill="#b03a2e"/>
+  </g>
+  <path d="M45 218 L195 178 L62 140 L178 104 L96 72" fill="none" stroke="#5b3a1e" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <rect x="112" y="190" width="16" height="28" rx="8" fill="#5b3a1e"/>
+  <g font-family="Georgia,serif" font-size="15" fill="#5b3a1e">
+    <rect x="8" y="26" width="62" height="26" rx="13" fill="#fffaf0" stroke="#8a6a42" stroke-width="2"/>
+    <text x="20" y="44">Selu!</text>
+    <rect x="168" y="58" width="52" height="26" rx="13" fill="#fffaf0" stroke="#8a6a42" stroke-width="2"/>
+    <text x="182" y="76">Ta!</text>
+    <rect x="160" y="122" width="72" height="26" rx="13" fill="#fffaf0" stroke="#8a6a42" stroke-width="2"/>
+    <text x="170" y="140">Olá!</text>
+  </g>
+  <circle cx="120" cy="34" r="4" fill="#c98a2d"/>
+</svg>
